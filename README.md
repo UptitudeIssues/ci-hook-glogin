@@ -1,0 +1,2 @@
+# ci-hook-glogin
+ci
