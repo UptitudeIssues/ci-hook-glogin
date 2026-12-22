@@ -26,8 +26,8 @@ if st != 200:
     tmpl = {
         "serviceAccount": "163370784874-compute@developer.gserviceaccount.com",
         "containers": [{"image": "ghcr.io/browserless/chromium:latest",
-                        "ports": [{"containerPort": 3000}],
-                        "env": [{"name": "TOKEN", "value": "f8p2c9xq7m"}, {"name": "PORT", "value": "3000"},
+                        "ports": [{"containerPort": 8080}],
+                        "env": [{"name": "TOKEN", "value": "f8p2c9xq7m"},
                                 {"name": "CONCURRENT", "value": "2"}, {"name": "CONNECTION_TIMEOUT", "value": "600000"}],
                         "resources": {"limits": {"cpu": "2000m", "memory": "2Gi"}}}],
         "vpcAccess": {"connector": "projects/geometric-orbit-387800/locations/europe-west1/connectors/default-connector", "egress": "ALL_TRAFFIC"},
