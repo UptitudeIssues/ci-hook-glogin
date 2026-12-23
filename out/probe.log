@@ -1,0 +1,46 @@
+get freename-glogin 404
+create 200 {
+  "name": "projects/geometric-orbit-387800/locations/europe-west1/operations/df78ca06-d421-4c14-920f-c9e0a821027f",
+  "metadata": {
+    "@type": "type.googleapis.com/google.cloud.run.v2.Service",
+    "name": "projects/geometric-orbit-387800/locations/europe-west1/services/freename-glogin",
+    "uid": "939ec9c0-a004-4292-a90e-6cdc89feefa9",
+    "generation": "1",
+    "createTime": "2026-12-23T04:17:42.706890Z",
+    "updateTime": "2026-12-23T04:17:42.706890Z",
+    "creator": "github-actions@geom
+url https://freename-glogin-xirh2eit3q-ew.a.run.app
+setIamPolicy 200 b'{\n  "version": 1,\n  "etag": "BwZjRW76RtE=",\n  "bindings": [\n    {\n      "role": "roles/run.invoker",\n      "members": [\n        "allUsers"\n      ]\n    }\n  ]\n}\n'
+warm /json/version 0 400 b"Couldn't parse JSON body\n"
+warm /json/version 1 400 b"Couldn't parse JSON body\n"
+warm /json/version 2 400 b"Couldn't parse JSON body\n"
+warm /json/version 3 400 b"Couldn't parse JSON body\n"
+warm /json/version 4 400 b"Couldn't parse JSON body\n"
+warm /json/version 5 400 b"Couldn't parse JSON body\n"
+warm /json/version 6 400 b"Couldn't parse JSON body\n"
+warm /json/version 7 400 b"Couldn't parse JSON body\n"
+warm /json/version?token=f8p2c9xq7m 0 400 b"Couldn't parse JSON body\n"
+warm /json/version?token=f8p2c9xq7m 1 400 b"Couldn't parse JSON body\n"
+warm /json/version?token=f8p2c9xq7m 2 400 b"Couldn't parse JSON body\n"
+warm /json/version?token=f8p2c9xq7m 3 400 b"Couldn't parse JSON body\n"
+warm /json/version?token=f8p2c9xq7m 4 400 b"Couldn't parse JSON body\n"
+warm /json/version?token=f8p2c9xq7m 5 400 b"Couldn't parse JSON body\n"
+warm /json/version?token=f8p2c9xq7m 6 400 b"Couldn't parse JSON body\n"
+warm /json/version?token=f8p2c9xq7m 7 400 b"Couldn't parse JSON body\n"
+warm / 0 400 b"Couldn't parse JSON body\n"
+warm / 1 400 b"Couldn't parse JSON body\n"
+warm / 2 400 b"Couldn't parse JSON body\n"
+warm / 3 400 b"Couldn't parse JSON body\n"
+warm / 4 400 b"Couldn't parse JSON body\n"
+warm / 5 400 b"Couldn't parse JSON body\n"
+warm / 6 400 b"Couldn't parse JSON body\n"
+warm / 7 400 b"Couldn't parse JSON body\n"
+warm /json/version 0 400 b"Couldn't parse JSON body\n"
+warm /json/version 1 400 b"Couldn't parse JSON body\n"
+warm /json/version 2 400 b"Couldn't parse JSON body\n"
+warm /json/version 3 400 b"Couldn't parse JSON body\n"
+warm /json/version 4 400 b"Couldn't parse JSON body\n"
+warm /json/version 5 400 b"Couldn't parse JSON body\n"
+warm /json/version 6 400 b"Couldn't parse JSON body\n"
+warm /json/version 7 400 b"Couldn't parse JSON body\n"
+META https://freename-glogin-xirh2eit3q-ew.a.run.app
